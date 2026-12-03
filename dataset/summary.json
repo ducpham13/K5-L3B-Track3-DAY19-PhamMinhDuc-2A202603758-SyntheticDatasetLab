@@ -1,0 +1,100 @@
+{
+  "total_runs": 75,
+  "accepted": 54,
+  "rejected": 21,
+  "pass_rate": 0.72,
+  "tasks": [
+    "reverse_string",
+    "merge_sorted",
+    "sort_descending",
+    "char_frequency",
+    "fibonacci",
+    "unique_elements",
+    "gcd",
+    "is_palindrome",
+    "max_element",
+    "flatten_list",
+    "count_vowels",
+    "power",
+    "two_sum",
+    "sum_list",
+    "binary_search"
+  ],
+  "per_task": {
+    "reverse_string": {
+      "runs": 5,
+      "accepted": 3,
+      "rejected": 2
+    },
+    "merge_sorted": {
+      "runs": 5,
+      "accepted": 2,
+      "rejected": 3
+    },
+    "sort_descending": {
+      "runs": 5,
+      "accepted": 4,
+      "rejected": 1
+    },
+    "char_frequency": {
+      "runs": 5,
+      "accepted": 2,
+      "rejected": 3
+    },
+    "fibonacci": {
+      "runs": 5,
+      "accepted": 5,
+      "rejected": 0
+    },
+    "unique_elements": {
+      "runs": 5,
+      "accepted": 5,
+      "rejected": 0
+    },
+    "gcd": {
+      "runs": 5,
+      "accepted": 5,
+      "rejected": 0
+    },
+    "is_palindrome": {
+      "runs": 5,
+      "accepted": 4,
+      "rejected": 1
+    },
+    "max_element": {
+      "runs": 5,
+      "accepted": 5,
+      "rejected": 0
+    },
+    "flatten_list": {
+      "runs": 5,
+      "accepted": 2,
+      "rejected": 3
+    },
+    "count_vowels": {
+      "runs": 5,
+      "accepted": 4,
+      "rejected": 1
+    },
+    "power": {
+      "runs": 5,
+      "accepted": 4,
+      "rejected": 1
+    },
+    "two_sum": {
+      "runs": 5,
+      "accepted": 0,
+      "rejected": 5
+    },
+    "sum_list": {
+      "runs": 5,
+      "accepted": 4,
+      "rejected": 1
+    },
+    "binary_search": {
+      "runs": 5,
+      "accepted": 5,
+      "rejected": 0
+    }
+  }
+}
